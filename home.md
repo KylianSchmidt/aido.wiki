@@ -2,12 +2,6 @@
 
 # Indices and Tables
 
-* ```
-  :ref:`<genindex>`_
-  ```
-* ```
-  :ref:`<modindex>`_
-  ```
-* ```
-  :ref:`<search>`_
-  ```
+* [General Index](genindex)
+* [Module Index](modindex)
+* [Search Page](search)
