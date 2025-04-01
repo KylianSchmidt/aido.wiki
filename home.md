@@ -1,7 +1,7 @@
-# Documentation of the AI Detector Optimzation (AIDO) package
+# Documentation of the AI Detector Optimization (AIDO) package
 
 # Indices and Tables
 
-* [Index](genindex.md)
-* [Module Index](py-modindex.md)
-* [Search Page](search.md)
+* <genindex>
+* <modindex>
+* <search>
