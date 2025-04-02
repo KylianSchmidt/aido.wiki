@@ -4,17 +4,9 @@
 
 ## aido.interface module
 
-### *class* aido.interface.\_UserInterfaceBase
-
-Bases: `ABC`
-
-#### create_surrogate_dataset(user_reco_loss, user_context=None)
-
-#### \_abc_impl *= <_abc._abc_data object>*
-
 ### *class* aido.interface.UserInterfaceBase
 
-Bases: [`_UserInterfaceBase`](#aido.interface._UserInterfaceBase)
+Bases: `_UserInterfaceBase`
 
 #### *abstract* simulate(parameter_dict_path, sim_output_path)
 
@@ -105,9 +97,44 @@ implementation to your reconstruction loss.
 * **Return type:**
   `Tensor`
 
-#### \_abc_impl *= <_abc._abc_data object>*
-
 ## aido.main module
+
+The AI Detector Optimization framework (AIDO) is a tool for learning the optimal
+design of particle physics detectors. By interpolating the results of simulations
+with slightly different geometries, it can iteratively find the best set of detector
+parameters.
+
+This framework fragments the workflow into
+
+```
+`b2luigi<https://b2luigi.readthedocs.io/en/stable/index.html>`_
+```
+
+
+Tasks for parallel simulations and the training of ML models on GPUs.
+
+In order to use this framework, you need:
+
+> 1. A simulation software. Any tool that can produce relevant information with which to
+>    gauge the performance of your detector. Explicitly, AIDO was developed with Geant4
+>    simulations in mind, but there is no hard constraint on this. The details about
+>    the requirements for you simulation software are explained further
+> 2. A reconstruction algorithm. This can be any piece of code that computes a loss function
+>    based on expected versus true Monte Carlo information. In essence, AIDO works by
+>    optimizing the loss you provide with this algorithm.
+
+A parameter is defined as any value that can be adjusted in your simulation software. It
+is the goal of AIDO to perform a hyperparameter optimization on this parameter to improve
+the loss calculated by the reconstruction algorithm. The :class: aido.SimulationParameter
+object is the basic building block for a parameter. It keeps track of the current value
+during the optimization process as well as other useful information.
+
+A set of parameters are combined into a single :class: aido.SimulationParameterDictionary
+which has extra tools. Most relevant is the way we interface the AIDO framework with your
+simulation and reconstruction. For this, the dictionary is stored as a json file which
+you can easily access in any programming language (for example C++ when using Geant4).
+By inputting these values in your simulation, AIDO is able to optimize the parameters
+automatically.
 
 ### aido.main.optimize(parameters, user_interface, simulation_tasks=1, max_iterations=50, threads=1, results_dir='./results/', description='', validation_tasks=0, \*\*kwargs)
 
@@ -549,10 +576,6 @@ Workflow:
 * **Return type:**
   `None`
 
-#### \_abc_impl *= <_abc._abc_data object>*
-
-#### \_namespace_at_class_time *= ''*
-
 ### *class* aido.scheduler.ReconstructionTask(\*args, \*\*kwargs)
 
 Bases: `AIDOTask`
@@ -597,10 +620,6 @@ Run the reconstruction process. The type of processing depends on the validation
 
 * **Return type:**
   `None`
-
-#### \_abc_impl *= <_abc._abc_data object>*
-
-#### \_namespace_at_class_time *= ''*
 
 ### *class* aido.scheduler.OptimizationTask(\*args, \*\*kwargs)
 
@@ -668,10 +687,6 @@ Updated parameter dict is the output of the optimizer and is saved as the parame
 
 Next parameter dict is the location of the next iteration’s parameter dict, if already exists, the
 : whole Tasks is skipped. Otherwise, the updated parameter dict is saved in this location
-
-#### \_abc_impl *= <_abc._abc_data object>*
-
-#### \_namespace_at_class_time *= ''*
 
 ### aido.scheduler.start_scheduler(parameters, user_interface, simulation_tasks, max_iterations, threads, results_dir, validation_tasks, \*\*kwargs)
 
@@ -1347,7 +1362,7 @@ Checks if the specified directory is of the ‘results’ format specified by AI
 
 ### *class* aido.UserInterfaceBase
 
-Bases: [`_UserInterfaceBase`](#aido.interface._UserInterfaceBase)
+Bases: `_UserInterfaceBase`
 
 #### *abstract* simulate(parameter_dict_path, sim_output_path)
 
@@ -1437,10 +1452,6 @@ implementation to your reconstruction loss.
 
 * **Return type:**
   `Tensor`
-
-#### \_abc_impl *= <_abc._abc_data object>*
-
-#### results_dir *: `str` | `PathLike`*
 
 ### *class* aido.Plotting
 
