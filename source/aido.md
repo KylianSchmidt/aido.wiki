@@ -107,14 +107,12 @@ implementation to your reconstruction loss.
 
 #### \_abc_impl *= <_abc._abc_data object>*
 
-#### results_dir *: `str` | `PathLike`*
-
 ## aido.main module
 
 ### aido.main.optimize(parameters, user_interface, simulation_tasks=1, max_iterations=50, threads=1, results_dir='./results/', description='', validation_tasks=0, \*\*kwargs)
 
 * **Parameters:**
-  * **parameters** (*List* *[**AIDO.parameter* *]*  *|* [*SimulationParameterDictionary*](#aido.SimulationParameterDictionary)) – Instance of a
+  * **parameters** (*List* *[**AIDO.parameter* *]*  *|* [*SimulationParameterDictionary*](#aido.simulation_helpers.SimulationParameterDictionary)) – Instance of a
     SimulationParameterDictionary with all the desired parameters. These are the starting parameters
     for the optimization loop and the outcome can depend on their starting values. Can also be a
     simple list of SimulationParameter / AIDO.parameters (the latter is a proxy method).

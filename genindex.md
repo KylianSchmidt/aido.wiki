@@ -277,8 +277,7 @@
 
 |
 
-  * [results_dir (aido.interface.UserInterfaceBase attribute)](source/aido.html#aido.interface.UserInterfaceBase.results_dir)
-    * [(aido.scheduler.OptimizationTask attribute)](source/aido.html#aido.scheduler.OptimizationTask.results_dir)
+  * [results_dir (aido.scheduler.OptimizationTask attribute)](source/aido.html#aido.scheduler.OptimizationTask.results_dir)
     * [(aido.scheduler.ReconstructionTask attribute)](source/aido.html#aido.scheduler.ReconstructionTask.results_dir)
     * [(aido.scheduler.SimulationTask attribute)](source/aido.html#aido.scheduler.SimulationTask.results_dir)
     * [(aido.UserInterfaceBase attribute)](source/aido.html#aido.UserInterfaceBase.results_dir)

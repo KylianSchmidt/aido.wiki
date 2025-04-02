@@ -14,7 +14,6 @@
       * [`UserInterfaceBase.plot()`](aido.md#aido.interface.UserInterfaceBase.plot)
       * [`UserInterfaceBase.loss()`](aido.md#aido.interface.UserInterfaceBase.loss)
       * [`UserInterfaceBase._abc_impl`](aido.md#aido.interface.UserInterfaceBase._abc_impl)
-      * [`UserInterfaceBase.results_dir`](aido.md#aido.interface.UserInterfaceBase.results_dir)
   * [aido.main module](aido.md#module-aido.main)
     * [`optimize()`](aido.md#aido.main.optimize)
     * [`check_results_folder_format()`](aido.md#aido.main.check_results_folder_format)
