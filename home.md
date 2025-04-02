@@ -1,4 +1,4 @@
-# Getting started
+# Introduction
 
 The AI Detector Optimization framework (AIDO) is a tool for learning the optimal
 design of particle physics detectors. By interpolating the results of simulations
@@ -32,6 +32,12 @@ By inputting these values in your simulation, AIDO is able to optimize the param
 automatically.
 
 For more details, see the API Reference section.
+
+# Documentation
+
+- [Getting Started](getting_started)
+- [Usage](usage)
+- [Examples](examples)
 
 # Indices and Tables
 
