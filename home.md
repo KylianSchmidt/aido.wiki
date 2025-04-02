@@ -37,7 +37,7 @@ For more details, see the API Reference section.
 
 - [Getting Started](getting_started)
 - [Usage](usage)
-- [Examples](examples)
+- [Examples](example)
 
 # Indices and Tables
 
