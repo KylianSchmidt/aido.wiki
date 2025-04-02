@@ -39,8 +39,6 @@ you can easily access in any programming language (for example C++ when using Ge
 By inputting these values in your simulation, AIDO is able to optimize the parameters
 automatically.
 
-- [`aido.optimize()`](source/aido.md#aido.optimize)
-
 For more details, see the API Reference section.
 
 # Indices and Tables
