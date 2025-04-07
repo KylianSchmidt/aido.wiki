@@ -5,7 +5,7 @@ design of particle physics detectors. By interpolating the results of simulation
 with slightly different geometries, it can iteratively find the best set of detector
 parameters.
 
-This framework fragments the workflow into [b2luigi]([https://b2luigi.readthedocs.io/en/stable/index.html](https://b2luigi.readthedocs.io/en/stable/index.html))
+This framework fragments the workflow into [b2luigi]()
 Tasks for parallel simulations and the training of ML models on GPUs.
 
 In order to use this framework, you need:
@@ -35,12 +35,12 @@ For more details, see the API Reference section.
 
 # Documentation
 
-- [Getting Started](getting_started)
-- [Usage](usage)
-- [Examples](example)
+- Getting Started
+- Usage
+- Examples
 
 # Indices and Tables
 
-* [General Index](genindex)
-* [Module Index](modindex)
-* [Search Page](search)
+* General Index
+* [Module Index]()
+* Search Page

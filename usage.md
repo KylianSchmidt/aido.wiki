@@ -12,6 +12,8 @@
 
 ## Formatting the dataset for optimization
 
-**Note** This will be changed in the future, where you (the user) will not be required to format the `pandas.Dataframe` yourself. 
+**Note** This will be changed in the future, where you (the user) will not be required to format the `pandas.Dataframe` yourself.
 
 ## Outputs
+
+The outputs are structured as follows:
