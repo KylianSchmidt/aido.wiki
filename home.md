@@ -5,18 +5,18 @@ design of particle physics detectors. By interpolating the results of simulation
 with slightly different geometries, it can iteratively find the best set of detector
 parameters.
 
-This framework fragments the workflow into [b2luigi]()
+This framework fragments the workflow into [b2luigi](https://b2luigi.belle2.org/index.html)
 Tasks for parallel simulations and the training of ML models on GPUs.
 
 In order to use this framework, you need:
 
-> 1. A simulation software. Any tool that can produce relevant information with which to
->    gauge the performance of your detector. Explicitly, AIDO was developed with Geant4
->    simulations in mind, but there is no hard constraint on this. The details about
->    the requirements for you simulation software are explained further
-> 2. A reconstruction algorithm. This can be any piece of code that computes a loss function
->    based on expected versus true Monte Carlo information. In essence, AIDO works by
->    optimizing the loss you provide with this algorithm.
+1. A simulation software. Any tool that can produce relevant information with which to
+   gauge the performance of your detector. Explicitly, AIDO was developed with Geant4
+   simulations in mind, but there is no hard constraint on this. The details about
+   the requirements for you simulation software are explained further
+2. A reconstruction algorithm. This can be any piece of code that computes a loss function
+   based on expected versus true Monte Carlo information. In essence, AIDO works by
+   optimizing the loss you provide with this algorithm.
 
 A parameter is defined as any value that can be adjusted in your simulation software. It
 is the goal of AIDO to perform a hyperparameter optimization on this parameter to improve
@@ -35,9 +35,13 @@ For more details, see the API Reference section.
 
 # Documentation
 
-- Getting Started
+- Getting Started getting_started
 - Usage
+  - :class:`aido.simulation_helpers.SimulationParameter`: single parameter with many options
+  - :class:`aido.simulation_helpers.SimulationParameterDictionary`: collection of parameters for your simulations
+  - :class:`aido.interface.UserInterfaceBase`: connection of your code to the aido framework
 - Examples
+  - :module:`examples.example_full_calorimeter.py`
 
 # Indices and Tables
 
